@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#781e28"><meta name="description" content="An offline-first private Bible study journal and reading tracker"><link rel="manifest" href="manifest.webmanifest"><title>Stillword · Bible Study</title><style>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#141210"><meta name="description" content="An offline-first private Bible study journal and reading tracker"><link rel="manifest" href="manifest.webmanifest"><title>Stillword · Bible Study</title><style>
 :root{--ink:#302326;--green:#852735;--cream:#faf6f0;--muted:#766a68;--line:#eadfdb;--gold:#ad864f;--white:#fff}*{box-sizing:border-box}body{margin:0;background:var(--cream);font:15px/1.55 system-ui,-apple-system,Segoe UI,sans-serif;color:var(--ink)}button,input,textarea,select{font:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #dfb4b3;outline-offset:2px}.shell{max-width:1190px;margin:auto;padding:28px 24px 80px}.top{display:flex;justify-content:space-between;gap:15px;align-items:center}.brand{font:600 29px Georgia,serif;letter-spacing:-1px}.brand span{color:var(--gold)}.eyebrow{text-transform:uppercase;font-size:11px;letter-spacing:2px;color:var(--green);font-weight:750}h1,h2,h3{font-family:Georgia,serif;font-weight:500;letter-spacing:-.5px}h1{font-size:clamp(33px,5vw,56px);line-height:1.12;margin:9px 0 14px}h2{font-size:27px;margin:0 0 12px}h3{font-size:21px;margin:0 0 10px}p{margin:8px 0 12px}.muted{color:var(--muted)}.nav{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 20px;padding:10px;border:1px solid var(--line);background:white;border-radius:15px}.nav button{border:1px solid transparent;background:#f8f0ed;padding:11px 15px;color:var(--ink);border-radius:10px;text-align:left;font-size:14px}.nav button.active{background:var(--green);color:white;font-weight:750}.nav button:focus-visible{outline:3px solid var(--gold)}.couple-answer{padding:15px;border:1px solid #ead4d0;border-radius:12px;background:#fcf3f0;white-space:pre-wrap;overflow-wrap:anywhere;min-height:100px}.couple-answers{display:grid;grid-template-columns:1fr 1fr;gap:12px}.couple-step{font-weight:700;color:var(--green);font-size:12px;letter-spacing:1px;text-transform:uppercase}.couple-question{font:500 clamp(21px,3vw,29px)/1.4 Georgia,serif;margin:12px 0 19px}.couple-controls{display:flex;flex-wrap:wrap;gap:9px;margin-top:16px}@media(max-width:600px){.couple-answers{grid-template-columns:1fr}}.nav-label{font-weight:750;margin-top:21px;color:var(--muted);font-size:12px;letter-spacing:.9px;text-transform:uppercase}.section-guide{padding:15px 18px;border:1px solid #e1c6bf;border-radius:12px;background:#faf0ed;margin:0 0 19px}.section-guide b{display:block;color:var(--green);margin-bottom:3px}.section-guide p{margin:0}.section-guide .steps{margin-top:7px;color:#784750}.hero{background:#701d2a;color:#fdfcf7;border-radius:20px;padding:34px 37px;display:grid;grid-template-columns:1.5fr 1fr;gap:25px}.hero .eyebrow,.hero .muted{color:#f0c9c6}.hero p{max-width:550px}.hero-aside{display:flex;align-items:center;justify-content:center}.circle{width:168px;height:168px;border:11px solid #ac6670;border-radius:100%;display:flex;align-items:center;justify-content:center;flex-direction:column;box-shadow:inset 0 0 0 3px #701d2a}.circle b{font-size:40px;font-family:Georgia,serif}.circle small{font-size:12px;color:#f9e4df}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:18px 0}.card{background:white;border:1px solid var(--line);border-radius:17px;padding:24px;min-width:0}.stat{font-size:32px;font-family:Georgia,serif}.btn{border:1px solid var(--green);background:var(--green);color:white;border-radius:10px;padding:10px 15px;font-weight:650}.btn.secondary{background:white;color:var(--green)}.btn.ghost{background:transparent;border-color:#e7cbc5;color:inherit}.btn.small{font-size:13px;padding:7px 11px}.btn:disabled{opacity:.4;cursor:not-allowed}.actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:18px}.two{display:grid;grid-template-columns:1.1fr .9fr;gap:18px}.progress{height:8px;border-radius:20px;background:#f0e3dd;overflow:hidden;margin:12px 0}.progress>div{height:100%;background:#aa4855}.chapter-grid{display:flex;flex-wrap:wrap;gap:7px;margin:15px 0}.chapter{min-width:42px;height:40px;border:1px solid #e9d8d2;background:#fff;border-radius:9px;color:var(--ink)}.chapter.done{background:#f4dfdc;border-color:#c98a8c;color:#7b2230}.chapter.selected{outline:2px solid var(--green);outline-offset:1px}.field{display:grid;gap:5px;margin:12px 0}.field label{font-size:12px;text-transform:uppercase;letter-spacing:.8px;color:var(--muted);font-weight:700}select,input,textarea{width:100%;padding:11px 12px;background:#fff;border:1px solid #e8d7d2;border-radius:10px;color:var(--ink)}textarea{min-height:100px;resize:vertical}.split{display:grid;grid-template-columns:1fr 1fr;gap:10px}.tabs-section{display:none}.tabs-section.active{display:block}.plan-item,.note-item{display:flex;align-items:flex-start;gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}.plan-item:last-child,.note-item:last-child{border-bottom:0}.plan-num{background:#f4e9e4;border-radius:9px;color:var(--green);min-width:40px;height:40px;display:grid;place-items:center;font-weight:750}.plan-text{flex:1}.plan-text b{display:block}.search{margin:12px 0 8px}.toast{position:fixed;bottom:20px;right:20px;background:#701d2a;color:white;padding:12px 18px;border-radius:9px;box-shadow:0 8px 30px #1233;display:none}.hint{background:#fcf5f0;border-left:3px solid #bd8585;padding:10px 14px;border-radius:5px;font-size:13px}.tiny{font-size:12px}.space{height:12px}.book-list{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.book-link{border:1px solid var(--line);text-align:left;padding:10px;border-radius:9px;background:white;font-size:13px}.book-link:hover{background:#fff4f0}.book-link span{float:right;color:var(--muted)}.footer{margin-top:25px;color:#786a66;font-size:12px}.danger{color:#a52a35}.verse{padding:14px;background:#fcf3ee;border-radius:12px;font:18px/1.6 Georgia,serif}.verse b{font:700 11px system-ui;color:var(--green);margin-right:8px}.empty{color:var(--muted);padding:20px 0}@media(max-width:760px){.shell{padding:17px 14px 60px}.hero{grid-template-columns:1fr;padding:24px}.hero-aside{justify-content:flex-start}.circle{width:112px;height:112px;border-width:8px}.circle b{font-size:27px}.grid,.two,.split,.book-list{grid-template-columns:1fr}.nav{margin-top:18px}.nav button{padding:8px 10px;font-size:13px}.card{padding:18px}}
 
 /* iOS-inspired visual system: clean grouped surfaces, tactile controls, restrained red */
@@ -53,8 +53,147 @@ textarea{min-height:106px}.field label{text-transform:none;letter-spacing:0;colo
 }
 @media(min-width:761px) and (max-width:1120px){.nav{flex-wrap:wrap}.nav button{flex:0 1 auto;padding:12px 15px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
-</style></head><body><main class="shell"><header class="top"><div class="brand">Still<span>word</span><div class="eyebrow">Bible study · offline first</div></div><div class="tiny muted" id="save-state">● Saved on this device</div></header><div class="nav-label">Explore the app · Select a tab below</div><nav class="nav" aria-label="App sections" role="tablist"><button class="active" role="tab" aria-selected="true" data-tab="home">Home</button><button role="tab" aria-selected="false" data-tab="read">Bible chapters</button><button role="tab" aria-selected="false" data-tab="study">My journal</button><button role="tab" aria-selected="false" data-tab="plan">30-day starter plan</button><button role="tab" aria-selected="false" data-tab="rpg">90-day Life of Christ</button><button role="tab" aria-selected="false" data-tab="together">Study together</button><button role="tab" aria-selected="false" data-tab="cloud">Partner activity</button><button role="tab" aria-selected="false" data-tab="settings">Backup & settings</button></nav>
-<section id="home" class="tabs-section active"><div class="section-guide"><b>HOME · Your study dashboard</b><p>See your overall progress and choose what you want to work on. This is a summary, not a separate study.</p><p class="steps"><strong>Start here:</strong> Choose the 30-day starter plan for a Bible overview, or the 90-day Life of Christ curriculum for daily guided topics.</p></div><div class="hero"><div><div class="eyebrow">A quieter way to grow</div><h1>Make room for the Word.</h1><p>Read deliberately. Observe carefully. Reflect honestly. Pick up exactly where you left off, even without internet.</p><div class="actions"><button class="btn" id="continue">Continue reading</button><button class="btn ghost" style="color:white" data-goto="study">Open study journal</button></div></div><div class="hero-aside"><div class="circle"><b id="pct">0%</b><small>Bible completed</small></div></div></div><div class="grid"><div class="card"><div class="eyebrow">Chapters read</div><div class="stat" id="count">0 / 1,189</div><div class="progress"><div id="bar" style="width:0%"></div></div></div><div class="card"><div class="eyebrow">Reading days</div><div class="stat" id="days">0</div><p class="muted tiny">Days on which you marked a chapter complete</p></div><div class="card"><div class="eyebrow">Journal entries</div><div class="stat" id="entries">0</div><p class="muted tiny">Personal observations and reflections</p></div></div><div class="card"><div class="eyebrow">For two people</div><h3>Study together · Reflect & Reveal</h3><p class="muted">Take turns answering privately, reveal your perspectives and discuss what you learn about each other and Scripture.</p><button class="btn" data-goto="together">Start a shared study →</button></div><div class="two"><div class="card"><div class="eyebrow">Continue where you left off</div><h2 id="last-ref">John 1</h2><p class="muted">Your reading selection is kept on this device.</p><button class="btn secondary" data-goto="read">Open reader</button></div><div class="card"><div class="eyebrow">A study rhythm</div><h3>Observe → Interpret → Apply</h3><p class="muted">What does the passage say? What did it mean in context? How should it shape my thinking or actions?</p><button class="btn secondary" data-goto="study">Reflect on a passage</button></div></div></section>
+
+/* Stillword / After Hours — Spotify information architecture with editorial, tactile restraint.
+   Own design system; no third-party logos, images, fonts, or external runtime dependencies. */
+:root{
+  --bg:#131211;--ink:#28211e;--green:#7d2533;--cream:#f2ede5;
+  --muted:#897e77;--line:#dcd2c7;--gold:#aa9067;--white:#fff;
+  --paper:#f2ede5;--paper-alt:#e9e0d4;--paper-ink:#292320;
+  --dim:#aaa19a;--shell:#171514;--shell-alt:#211e1c;
+  --wine:#752533;--wine-light:#943e4b
+}
+html{color-scheme:dark}
+body{background:var(--bg);color:#f3eee8;font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;letter-spacing:.005em;line-height:1.52}
+.shell{max-width:1200px;padding:29px 30px 110px}
+.top{padding:3px 1px 26px;border-bottom:1px solid #37312d;align-items:center}
+.brand{font-family:Georgia,"Times New Roman",serif;letter-spacing:-1.5px;font-size:34px;font-weight:600;color:#f5f0e9}
+.brand span{color:#b15d68}.brand .eyebrow{font-family:-apple-system,BlinkMacSystemFont,sans-serif;color:#aa9b90;letter-spacing:2px;font-weight:600;font-size:9px;margin-top:2px}
+#save-state{color:#b2aa9e;font-size:11px}
+.nav-label,.home-overline{font-size:10px;letter-spacing:2px;font-weight:700;color:#c8b7a5}
+.nav-label{margin-top:24px;margin-bottom:11px}
+.nav-hint,.home-overline span{float:right;color:#8e847a;letter-spacing:1.2px;font-weight:500}
+.nav{background:transparent;border:0;box-shadow:none;display:flex;flex-wrap:wrap;gap:7px;padding:0;margin:8px 0 28px}
+.nav button{flex:0 0 auto;color:#b5a9a0;background:#24211f;border:1px solid #34302e;padding:10px 16px;font-size:12px;font-weight:600;border-radius:999px;transition:background .18s,color .18s}
+.nav button.active{background:#e9e0d4;color:#221c19;box-shadow:none;border-color:#e9e0d4}
+.nav button:hover:not(.active){background:#36302d}
+.tabs-section{color:#f1ebe5}
+.tabs-section > h1,.tabs-section > h2{font-family:Georgia,"Times New Roman",serif;font-weight:400;letter-spacing:-.045em;color:#f5f0e8}
+.tabs-section > .muted{color:#b5aba2}
+h1,h2,h3{letter-spacing:-.025em}
+h1{font-size:clamp(38px,5vw,60px);font-weight:500}
+h2{font-size:27px;font-weight:550}
+h3{font-size:20px;font-weight:620}
+.eyebrow{color:#79505a;letter-spacing:1.65px;font-size:10px;font-weight:700}
+.muted{color:#70655e}
+.section-guide{background:#25201e;color:#ded2c6;border:1px solid #37302d;border-radius:12px;padding:17px 20px;margin-bottom:26px}
+.section-guide b{color:#e6d0c3;letter-spacing:1px;font-weight:700}
+.section-guide .steps,.section-guide p{color:#b4a69d}
+.card{background:var(--paper);color:var(--paper-ink);border:1px solid #e1d8ca;border-radius:10px;padding:25px;box-shadow:none}
+.card h2,.card h3{color:var(--paper-ink)}
+.card .muted{color:#766b64}
+.card .eyebrow{color:#835c57}
+.card .stat{color:#362620}
+.grid{gap:14px;margin:20px 0}.two{gap:15px}
+.hero{background:linear-gradient(118deg,#4e1f28 0%,#752635 56%,#42252a 100%);padding:47px 47px 40px;grid-template-columns:1.35fr .65fr;gap:18px;border:1px solid #8a3c47;border-radius:13px;box-shadow:none;margin:15px 0 32px}
+.hero h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(50px,6vw,77px);line-height:1.02;font-weight:400;letter-spacing:-.06em;margin:14px 0 25px}
+.hero h1 em{font-weight:400;color:#e2b7a8}
+.hero .eyebrow{color:#e6c6b6;letter-spacing:2px}
+.hero p{color:#ebd8d0;max-width:460px;font-size:15px}
+.hero .actions{margin-top:25px}
+.hero-aside{justify-content:center}
+.circle{width:170px;height:170px;border:1px solid #d4aa9b;background:#ffffff0b;box-shadow:0 0 0 14px #ffffff08}
+.circle b{font:400 49px Georgia,serif;color:#fff}
+.circle small{color:#f2d1c6;text-align:center;max-width:90px}
+.btn{border-radius:5px;min-height:45px;border:1px solid var(--wine);background:var(--wine);color:#fff;padding:12px 17px;font-size:13px;font-weight:650;box-shadow:none}
+.btn:hover:not(:disabled){filter:brightness(1.08)}
+.btn.secondary{background:#e8ddcf;color:#522931;border-color:#d6c8b7}
+.btn.ghost{background:transparent;color:inherit;border:1px solid #b49c94}
+.btn:focus-visible,.nav button:focus-visible{outline:2px solid #b15d68;outline-offset:3px}
+.hero .btn.hero-cta{background:#f2ede5;color:#422028;border-color:#f2ede5}
+.hero .btn.ghost{border-color:#c49294;background:transparent;color:#fff}
+.home-overline{margin:22px 0 12px}
+.section-heading{display:flex;align-items:end;justify-content:space-between;margin:25px 2px 10px;gap:14px}
+.section-heading h2{color:#f1e8dd;font:400 clamp(23px,3vw,32px) Georgia,serif;letter-spacing:-.04em;margin:0}
+.section-heading span{color:#8e8177;font-size:10px;letter-spacing:1.5px}
+.home-stats .card{background:#24211f;border-color:#36312e;color:#eae1d8}
+.home-stats .eyebrow{color:#a99b91}.home-stats .stat{color:#f3eee8}
+.home-stats .muted{color:#a99b91}
+.home-stats .progress{background:#45332f}
+.home-collections{display:grid;grid-template-columns:1.15fr .85fr;gap:15px}
+.home-collections .card{min-height:265px;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;padding:29px}
+.home-collections h3{font-family:Georgia,"Times New Roman",serif;font-size:clamp(28px,3.4vw,42px);font-weight:400;letter-spacing:-.055em;line-height:1.07;margin:18px 0 10px}
+.home-collections p{font-size:13px;max-width:420px;margin-bottom:22px}
+.home-collections .btn{margin-top:auto}
+.collection-feature{background:#d9c9b8;border-color:#d9c9b8}
+.collection-lessons{background:#c9aaa4;border-color:#c9aaa4}
+.collection-ordinal{font:700 10px -apple-system,BlinkMacSystemFont,sans-serif;letter-spacing:1.6px;color:#714b4b}
+.progress{height:5px;background:#d9c9ba;border-radius:0}
+.progress>div{background:#8b3540;border-radius:0}
+.stat{font:500 34px Georgia,"Times New Roman",serif;letter-spacing:-1px}
+input,select,textarea{color:#312a27;background:#fdf9f2;border:1px solid #d5c8b8;border-radius:5px;min-height:47px;font-size:16px;box-shadow:none}
+input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid #963e4d}
+.field label{font-size:11px;color:#705f57;text-transform:uppercase;letter-spacing:1px;font-weight:700}
+.hint{color:#594e47;background:#e7ddd0;border:0;border-radius:5px;padding:17px}
+.hint p{color:inherit}
+.verse{background:#e8ded3;border-radius:4px;color:#332823}
+.chapter{border-radius:4px;border-color:#d8ccbd;min-width:44px;height:44px;background:#f7f1e8}
+.chapter.done{background:#e5c8c6;border-color:#ca9497;color:#712935}
+.chapter.selected{outline:2px solid #853443}
+.plan-num{border-radius:4px;background:#dfd3c3;color:#63313a}
+.plan-item{padding:17px 0}
+.plan-text b{font-weight:650}
+.book-link{border-radius:4px;background:#faf5eb;min-height:49px}
+.book-link:hover{background:#e9d9cd}
+.couple-answer{color:#342927;background:#e6d7c9;border:1px solid #d1bbac;border-radius:5px}
+.couple-step{color:#873b48}
+.couple-question{font-family:Georgia,serif;font-weight:400;line-height:1.24}
+.toast{background:#e9ded1;color:#382726;border:1px solid #b69f90;border-radius:6px}
+.footer{color:#9a8c80}
+#plan-list .plan-item,#note-list .note-item,#together-history .together-entry,#cloud-partner-activity .together-entry{border-bottom-color:#d9caba}
+#rpg .card:first-child,#together .card,#cloud .card{box-shadow:none}
+#settings .card .hint{color:#514841}
+.mobile-more{background:#e9e0d4;color:#322723}
+@media(max-width:760px){
+ html{color-scheme:dark}
+ body{background:#131211}
+ .shell{padding:19px 17px calc(115px + env(safe-area-inset-bottom))}
+ .top{padding:2px 1px 18px}.brand{font-size:28px}
+ .top #save-state{color:#b7aaa0}
+ .tabs-section h1{font-size:39px}
+ .hero{grid-template-columns:1fr;padding:32px 26px;border-radius:9px;margin:13px 0 27px;gap:20px}
+ .hero h1{font-size:clamp(49px,12vw,63px);margin:10px 0 18px}
+ .hero p{font-size:14px}
+ .hero-aside{justify-content:flex-start}
+ .circle{width:102px;height:102px;border:1px solid #d4aa9b;box-shadow:0 0 0 8px #ffffff08}
+ .circle b{font-size:27px}
+ .circle small{font-size:9px}
+ .grid,.two,.split,.book-list,.home-collections{grid-template-columns:1fr;gap:11px}
+ .card{border-radius:7px;padding:21px}
+ .home-stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+ .home-stats .card{padding:16px;min-width:0}
+ .home-stats .card:last-child{grid-column:1/-1}
+ .home-stats .stat{font-size:29px}
+ .home-collections .card{min-height:235px;padding:25px}
+ .home-collections h3{font-size:37px}
+ .section-heading{margin:26px 0 11px}
+ .section-heading h2{font-size:26px}
+ .section-heading span{font-size:8px;letter-spacing:1px}
+ .section-guide{border-radius:6px;padding:16px}
+ .btn{border-radius:5px;min-height:47px}
+ .mobile-bar{background:#191715f5;border-top:1px solid #41352f;box-shadow:none;padding-top:10px;padding-bottom:calc(8px + env(safe-area-inset-bottom))}
+ .mobile-bar button{color:#978a7e;background:transparent;border-radius:3px;font-weight:550}
+ .mobile-bar button.active{color:#f2e6da;background:transparent}
+ .mobile-bar button.active svg{color:#d9b1a6}
+ .mobile-more{background:#eae0d4;border:1px solid #c6b7a8;border-radius:8px;padding:12px;box-shadow:0 15px 35px #0008}
+ .mobile-more button{color:#372b27;background:#f5eee4;border-radius:4px}
+ .mobile-more b{color:#6f5b52}
+ .toast{bottom:calc(90px + env(safe-area-inset-bottom));border-radius:5px}
+ .home-overline span{display:none}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style></head><body><main class="shell"><header class="top"><div class="brand">Still<span>word</span><div class="eyebrow">Bible study · offline first</div></div><div class="tiny muted" id="save-state">● Saved on this device</div></header><div class="nav-label">YOUR LIBRARY <span class="nav-hint">Choose a collection</span></div><nav class="nav" aria-label="App sections" role="tablist"><button class="active" role="tab" aria-selected="true" data-tab="home">Home</button><button role="tab" aria-selected="false" data-tab="read">Bible chapters</button><button role="tab" aria-selected="false" data-tab="study">My journal</button><button role="tab" aria-selected="false" data-tab="plan">30-day starter plan</button><button role="tab" aria-selected="false" data-tab="rpg">90-day Life of Christ</button><button role="tab" aria-selected="false" data-tab="together">Study together</button><button role="tab" aria-selected="false" data-tab="cloud">Partner activity</button><button role="tab" aria-selected="false" data-tab="settings">Backup & settings</button></nav>
+<section id="home" class="tabs-section active"><div class="home-overline">YOUR QUIET SPACE <span>READ · REFLECT · GROW</span></div><div class="hero"><div><div class="eyebrow">STILLWORD · A PERSONAL PRACTICE</div><h1>Make room<br>for the <em>Word.</em></h1><p>Scripture, reflection and conversation. Return to what matters, one passage at a time.</p><div class="actions"><button class="btn hero-cta" id="continue">Continue reading <span aria-hidden="true">↗</span></button><button class="btn ghost" style="color:white" data-goto="rpg">Explore the curriculum</button></div></div><div class="hero-aside"><div class="circle"><b id="pct">0%</b><small>Bible completed</small></div></div></div><div class="section-heading"><h2>Your progress</h2><span>AT A GLANCE</span></div><div class="grid home-stats"><div class="card"><div class="eyebrow">Chapters read</div><div class="stat" id="count">0 / 1,189</div><div class="progress"><div id="bar" style="width:0%"></div></div></div><div class="card"><div class="eyebrow">Reading days</div><div class="stat" id="days">0</div><p class="muted tiny">Days on which you marked a chapter complete</p></div><div class="card"><div class="eyebrow">Journal entries</div><div class="stat" id="entries">0</div><p class="muted tiny">Personal observations and reflections</p></div></div><div class="section-heading"><h2>Made for your journey</h2><span>CURATED FOR YOU</span></div><div class="home-collections"><div class="card collection-feature"><div class="collection-ordinal">COLLECTION 01 / TOGETHER</div><h3>Two perspectives.<br>One conversation.</h3><p>Answer privately. Reveal together. Discover the ways Scripture meets your lives.</p><button class="btn" data-goto="together">Begin together <span aria-hidden="true">↗</span></button></div><div class="card collection-lessons"><div class="collection-ordinal">COLLECTION 02 / LIFE OF CHRIST</div><h3>A journey<br>through His life.</h3><p>Ninety focused sessions with Scripture, reflections and prayer.</p><button class="btn secondary" data-goto="rpg">Browse the 90-day study ↗</button></div></div><div class="section-heading"><h2>Pick up where you left off</h2><span>YOUR LIBRARY</span></div><div class="two"><div class="card"><div class="eyebrow">Continue where you left off</div><h2 id="last-ref">John 1</h2><p class="muted">Your reading selection is kept on this device.</p><button class="btn secondary" data-goto="read">Open reader</button></div><div class="card"><div class="eyebrow">YOUR NOTES</div><h3>Observe. Interpret. Apply.</h3><p class="muted">What does the passage say? What did it mean in context? How should it shape my thinking or actions?</p><button class="btn secondary" data-goto="study">Reflect on a passage</button></div></div></section>
 <section id="read" class="tabs-section"><div class="section-guide"><b>BIBLE CHAPTERS · Track what you read</b><p>Use this to choose any of the 66 Bible books and record which chapters you have finished.</p><p class="steps"><strong>How:</strong> 1. Choose a book and chapter. 2. Read the passage in your Bible (full text is not yet included here). 3. Tap “Mark chapter read”. For reflection, select “Study this chapter”.</p></div><div class="eyebrow">Reading workspace</div><h1>Read & track</h1><div class="two"><div class="card"><div class="split"><div class="field"><label for="book">Book</label><select id="book"></select></div><div class="field"><label for="chapter">Chapter</label><select id="chapter"></select></div></div><h2 id="reading-ref">John 1</h2><div class="muted tiny" id="book-progress"></div><div class="progress"><div id="book-bar"></div></div><div id="chapters" class="chapter-grid"></div><div class="actions"><button class="btn secondary" id="prev">← Previous</button><button class="btn secondary" id="next">Next →</button><button class="btn" id="mark">Mark chapter read</button></div></div><div class="card"><div class="eyebrow">Passage & reflection</div><h3 id="passage-ref">John 1</h3><div id="verse-box" class="verse"></div><p class="muted tiny">Offline sample verses are included for John 1:1–5. Other passages can be copied into the private passage area below. Full KJV text is not bundled.</p><div class="field"><label for="passage">Your passage text (optional, stored locally)</label><textarea id="passage" placeholder="Paste the passage you wish to study here…"></textarea></div><div class="actions"><button class="btn secondary" id="save-passage">Save passage</button><button class="btn ghost" data-goto="study">Study this chapter →</button></div></div></div><div class="card"><div class="eyebrow">Browse the Bible</div><h3>All 66 books</h3><div class="book-list" id="books"></div></div></section>
 <section id="study" class="tabs-section"><div class="section-guide"><b>MY JOURNAL · Understand and apply Scripture</b><p>Write your own study notes on a Bible chapter. This is different from the structured 90-day curriculum.</p><p class="steps"><strong>How:</strong> 1. Pick the chapter. 2. Write what it says, what it means and how you will respond. 3. Tap “Save journal entry”. Saved entries appear on the right or below.</p></div><div class="eyebrow">Private and deliberate</div><h1>Study journal</h1><div class="two"><div class="card"><div class="split"><div class="field"><label>Book</label><select id="study-book"></select></div><div class="field"><label>Chapter</label><select id="study-chapter"></select></div></div><div class="hint">Use the prompts as a guide, not a formula. Distinguish the text's original context from your personal application.</div><div class="field"><label for="observe">1 · Observation — What does the text actually say?</label><textarea id="observe" placeholder="Key words, people, repeated ideas, structure, questions…"></textarea></div><div class="field"><label for="interpret">2 · Interpretation — What does it mean in context?</label><textarea id="interpret" placeholder="Who wrote it, to whom, and why? What does the surrounding passage reveal?"></textarea></div><div class="field"><label for="apply">3 · Application — What should change?</label><textarea id="apply" placeholder="One specific response, prayer, or action…"></textarea></div><div class="field"><label for="prayer">Prayer / further questions (optional)</label><textarea id="prayer" placeholder="Prayer, unresolved questions, cross-references…"></textarea></div><div class="actions"><button class="btn" id="save-note">Save journal entry</button><button class="btn secondary" id="clear-note">New / clear fields</button></div><p class="muted tiny">Saving again for the same chapter updates that chapter's journal entry.</p></div><div class="card"><div class="eyebrow">Your entries</div><h3>Study history</h3><input id="note-search" class="search" placeholder="Search notes or references" aria-label="Search study journal"><div id="note-list"></div></div></div></section>
 <section id="plan" class="tabs-section"><div class="section-guide"><b>30-DAY STARTER PLAN · Explore key Bible passages</b><p>An introductory selection of 30 readings across the Bible. This is a separate plan from the Life of Christ curriculum.</p><p class="steps"><strong>How:</strong> 1. Begin at Day 1, or pick another topic. 2. Tap “Read” to open that chapter in the tracker. 3. Return here and tap “Complete” when finished.</p></div><div class="eyebrow">A place to begin</div><h1>30-day reading plan</h1><p class="muted">An introductory journey through selected passages in the Bible. No deadlines and no penalty for missing a day; mark sessions complete in your own time.</p><div class="card"><div class="eyebrow" id="plan-count">0 of 30 sessions finished</div><div class="progress"><div id="plan-bar"></div></div><div id="plan-list"></div></div></section>
