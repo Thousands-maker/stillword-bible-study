@@ -31,3 +31,11 @@ Select **Study together** to choose any of the 90 Life of Christ lessons. Two pe
 ## Session prayers
 
 Each of the 90 Life of Christ curriculum sessions includes an original theme-specific prayer. The same prayer appears in the individual curriculum and at the end of a Study Together conversation. Couples can discuss their own requests and save a shared takeaway. Personal notes and progress stay in local browser storage.
+
+## Reflection journeys — branching questions and read-backs
+
+Open **Home → Begin a reflection** or **More → Reflection journeys**. Choose one of the 90 Scripture sessions, then each person privately chooses from four perspectives. The chosen response leads to a different follow-up and an optional free-text reflection. Once both are done, answers are revealed side by side for discussion.
+
+Both people can opt in to saving their choices, selected follow-ups, written replies and shared takeaway. If saving is unchecked, no responses are kept. Saved entries remain in browser `localStorage` under the existing `stillword.v1` key and are included in manual JSON backups. They are **not uploaded to Supabase**; do not treat this as a cross-device shared archive. The feature provides a locally generated 14- or 30-day read-back: recorded themes, whether first responses matched, excerpts from notes, and a reflective follow-up. It does not make AI or psychological assessments, and does not send notifications or run analysis while the app is closed.
+
+The site includes an offline service worker for its static assets and uses network-first updates with cached fallbacks after the first successful visit.
