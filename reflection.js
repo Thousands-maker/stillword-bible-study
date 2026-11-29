@@ -116,6 +116,10 @@ function reflectionRenderReview(){
  const counts={};for(const e of entries)counts[e.theme]=(counts[e.theme]||0)+1;
  const ordered=Object.entries(counts).sort((a,b)=>b[1]-a[1]);
  const primary=REFLECTION_THEMES.find(t=>t.id===ordered[0][0])||REFLECTION_THEMES[0];
+ const primaryEntries=entries.filter(e=>e.theme===primary.id);
+ const dominantChoices={};for(const e of primaryEntries)for(const p of e.people){dominantChoices[p.choice]=(dominantChoices[p.choice]||0)+1}
+ const leadChoiceIndex=Object.entries(dominantChoices).sort((a,b)=>b[1]-a[1])[0]?.[0];
+ const leadChoice=primary.choices[Number(leadChoiceIndex)]||primary.choices[0];
  const same=entries.filter(e=>e.people[0].choice===e.people[1].choice).length;
  const different=total-same;
  const snippets=responses.filter(p=>p.note?.trim()).slice(-4).reverse();
@@ -130,7 +134,7 @@ function reflectionRenderReview(){
  '<div class="reflection-reading"><strong>Big food for thought</strong><p>'+escaped(food)+'</p><p class="tiny">Reflection grounded in the answers you saved. It does not assess your faith, relationship, or motives.</p></div>'+
  (snippets.length?'<h4>In your own words</h4>'+snippets.map(p=>'<blockquote class="reflection-quote">“'+escaped(p.note.slice(0,320))+'”<small>'+escaped(p.name)+' · '+escaped(p.entry.date)+'</small></blockquote>').join(''):'<p class="muted">No free-text reflections saved during this period.</p>')+
  (wide.length?'<h4>Shared takeaways</h4>'+wide.map(e=>'<p class="reflection-takeaway">'+escaped(e.shared)+'</p>').join(''):'')+
- '<div class="reflection-reading"><strong>One question to carry forward</strong><p>'+escaped(primary.choices[0].next)+'</p></div>'+
+ '<div class="reflection-reading"><strong>One question to carry forward</strong><p>'+escaped(leadChoice.next)+'</p></div>'+
  '<p class="tiny">This is a local, rules-based read-back—not an AI-generated psychological analysis. It updates when you save new responses; nothing runs while the app is closed.</p>';
 }
 function reflectionRenderHistory(){
