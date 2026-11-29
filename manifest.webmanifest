@@ -1,0 +1,11 @@
+{
+  "name": "Stillword — Bible Study",
+  "short_name": "Stillword",
+  "description": "Offline Bible study, shared reflections and thoughtful conversations",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#131211",
+  "theme_color": "#131211",
+  "icons": []
+}
