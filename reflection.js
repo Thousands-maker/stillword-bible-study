@@ -87,7 +87,7 @@ function reflectionReveal(){
   if(!retain){reflectionDraft=null;reflectionSetStatus('Finished without saving private responses.');reflectionRenderIdle();return}
   const entry={id:(Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,9)),date:reflectionToday(),savedAt:new Date().toISOString(),lesson:lesson.date,title:lesson.title,passage:lesson.passage,theme:theme.id,people:people.map(p=>({name:p.name,choice:p.choice,follow:p.follow,note:p.note||''})),shared:document.getElementById('reflection-shared').value.trim()};
   data.reflectionEntries=[...reflectionStore(),entry];persist();
-  reflectionDraft=null;reflectionSetStatus('Reflection saved privately on this device.');reflectionRenderIdle();reflectionRenderReview();
+  reflectionDraft=null;reflectionSetStatus('Reflection saved privately on this device.');reflectionRenderIdle();reflectionRenderReview();reflectionRenderHistory();
  };
  document.getElementById('reflection-discard').onclick=()=>{reflectionDraft=null;reflectionSetStatus('Session ended. No answers were saved.');reflectionRenderIdle()};
 }
