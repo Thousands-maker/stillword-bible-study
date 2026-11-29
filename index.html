@@ -319,6 +319,28 @@ input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px soli
  .reflection-choices button{font-size:14px;min-height:58px}
  .reflection-main-card{scroll-margin-top:18px}
 }
+
+/* Compact Home feature: preserve all text, both actions and progress */
+#home .hero{padding:29px 33px 27px;gap:14px;margin:12px 0 20px;align-items:center;grid-template-columns:minmax(0,1fr) auto}
+#home .hero h1{font-size:clamp(40px,4.8vw,57px);margin:8px 0 13px;line-height:1.04}
+#home .hero p{font-size:13px;line-height:1.48;margin:5px 0 10px;max-width:480px}
+#home .hero .actions{margin-top:15px;gap:8px}
+#home .hero .btn{min-height:39px;padding:9px 12px;font-size:12px}
+#home .hero .circle{width:110px;height:110px;border:1px solid #d4aa9b;box-shadow:0 0 0 7px #ffffff08}
+#home .hero .circle b{font-size:29px}
+#home .hero .circle small{font-size:10px}
+@media(max-width:760px){
+ #home .hero{display:flex;flex-direction:column;align-items:stretch;padding:22px 21px 17px;gap:9px;margin:10px 0 18px}
+ #home .hero h1{font-size:clamp(38px,9.2vw,45px);line-height:1.03;margin:7px 0 12px}
+ #home .hero p{font-size:12.5px;line-height:1.45;margin:0 0 10px}
+ #home .hero .eyebrow{font-size:9px;letter-spacing:1.45px}
+ #home .hero .actions{margin-top:11px;gap:7px;flex-wrap:wrap}
+ #home .hero .btn{min-height:38px;padding:8px 10px;font-size:11px}
+ #home .hero-aside{justify-content:flex-start;margin-top:2px}
+ #home .hero .circle{display:flex;flex-direction:row;justify-content:flex-start;align-items:center;gap:9px;width:auto;height:auto;min-height:25px;background:transparent;border:0;box-shadow:none}
+ #home .hero .circle b{font:400 22px Georgia,serif}
+ #home .hero .circle small{font-size:10px;max-width:none}
+}
 </style></head><body><main class="shell"><header class="top"><div class="brand">Still<span>word</span><div class="eyebrow">Bible study · offline first</div></div><div class="tiny muted" id="save-state">● Saved on this device</div></header><section id="home" class="tabs-section active"><div class="home-overline">YOUR QUIET SPACE <span>READ · REFLECT · GROW</span></div><div class="hero"><div><div class="eyebrow">STILLWORD · A PERSONAL PRACTICE</div><h1>Make room<br>for the <em>Word.</em></h1><p>Scripture, reflection and conversation. Return to what matters, one passage at a time.</p><div class="actions"><button class="btn hero-cta" id="continue">Continue reading <span aria-hidden="true">↗</span></button><button class="btn ghost" style="color:white" data-goto="rpg">Explore the curriculum</button></div></div><div class="hero-aside"><div class="circle"><b id="pct">0%</b><small>Bible completed</small></div></div></div><div class="section-heading"><h2>A moment in the Word</h2><span>DAILY & WEEKLY REFLECTION</span></div>
 <div class="daily-editorial">
   <article class="daily-verse" aria-labelledby="daily-verse-heading">
