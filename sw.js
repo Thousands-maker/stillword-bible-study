@@ -1,4 +1,4 @@
-const CACHE='stillword-shell-2026-11-30-1';
+const CACHE='stillword-shell-2026-11-30-2';
 const CORE=['./','./index.html','./reflection.js','./sync.js','./manifest.webmanifest'];
 self.addEventListener('install',event=>{
  event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(CORE)).then(()=>self.skipWaiting()));
