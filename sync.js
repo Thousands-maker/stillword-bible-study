@@ -52,7 +52,7 @@ async function cloudUser(){
 async function cloudSetupProfile(){
  const user=await cloudUser();
  const name=user.user_metadata?.display_name||user.email?.split('@')[0]||'Study partner';
- await cloudRequest('/rest/v1/stillword_profiles?on_conflict=user_id','POST',{user_id:user.id,display_name:name},{}, {'Prefer':'resolution=merge-duplicates,return=minimal'});
+ await cloudRequest('/rest/v1/stillword_profiles?on_conflict=user_id','POST',{user_id:user.id,display_name:name},true, {'Prefer':'resolution=merge-duplicates,return=minimal'});
 }
 async function cloudLoadPair(){
  const user=cloudMe();if(!user)return;
@@ -135,7 +135,7 @@ async function cloudSync(){
  cloudWorking=true;
  try{
   if(!await cloudValid())return;
-  await cloudLoadPair();await cloudPush();await cloudPull();cloudStatus('Synced · '+new Date().toLocaleTimeString());
+  await cloudSetupProfile();await cloudLoadPair();await cloudPush();await cloudPull();cloudStatus('Synced · '+new Date().toLocaleTimeString());
  }catch(e){cloudErr(e)}
  finally{cloudWorking=false;if(cloudPending){cloudPending=false;setTimeout(cloudSync,1000)}}
 }
