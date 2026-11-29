@@ -27,10 +27,12 @@ jobs:
       - name: Prepare static website
         run: |
           mkdir -p site
-          cp index.html sync.js reflection.js site/
+          cp index.html sync.js reflection.js sw.js manifest.webmanifest site/
           test -s site/index.html
           test -s site/sync.js
           test -s site/reflection.js
+          test -s site/sw.js
+          test -s site/manifest.webmanifest
           touch site/.nojekyll
       - name: Upload website
         uses: actions/upload-pages-artifact@v4
