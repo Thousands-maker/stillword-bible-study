@@ -341,6 +341,55 @@ input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px soli
  #home .hero .circle b{font:400 22px Georgia,serif}
  #home .hero .circle small{font-size:10px;max-width:none}
 }
+
+/* Home hero v3 — compact, deliberately laid out instead of stacked. */
+@media (max-width:760px){
+ #home .hero{
+  display:grid!important;
+  grid-template-columns:minmax(0,1fr) 60px!important;
+  grid-template-rows:auto auto auto auto!important;
+  column-gap:10px!important;row-gap:5px!important;
+  align-items:center!important;
+  padding:15px 16px 14px!important;
+  margin:7px 0 14px!important;
+  min-height:0!important;
+ }
+ #home .hero > div:first-child{display:contents!important}
+ #home .hero .eyebrow{grid-column:1/-1;grid-row:1;font-size:8px!important;letter-spacing:1.1px!important;margin:0!important}
+ #home .hero h1{
+  grid-column:1;grid-row:2;
+  font-size:clamp(27px,7.3vw,33px)!important;
+  line-height:1.03!important;
+  margin:3px 0 4px!important;
+  letter-spacing:-.05em!important;
+ }
+ #home .hero-aside{grid-column:2;grid-row:2;justify-content:center!important;margin:0!important;min-width:0}
+ #home .hero .circle{
+  display:flex!important;flex-direction:column!important;
+  justify-content:center!important;align-items:center!important;
+  width:56px!important;height:56px!important;
+  min-height:0!important;gap:0!important;
+  border:1px solid #cb9d9a!important;border-radius:50%!important;
+  background:#ffffff0a!important;box-shadow:none!important;
+ }
+ #home .hero .circle b{font:400 20px Georgia,serif!important;line-height:1.1!important}
+ #home .hero .circle small{font-size:7px!important;line-height:1.15!important;max-width:44px!important;text-align:center}
+ #home .hero p{
+  grid-column:1/-1;grid-row:3;
+  margin:0 0 3px!important;
+  max-width:none!important;font-size:11px!important;line-height:1.32!important;
+ }
+ #home .hero .actions{
+  grid-column:1/-1;grid-row:4;display:grid!important;
+  grid-template-columns:1fr 1fr!important;
+  gap:7px!important;margin:3px 0 0!important;
+ }
+ #home .hero .actions .btn{
+  width:100%;min-width:0;min-height:35px!important;
+  padding:7px 5px!important;font-size:10px!important;
+  line-height:1.1!important;white-space:normal;
+ }
+}
 </style></head><body><main class="shell"><header class="top"><div class="brand">Still<span>word</span><div class="eyebrow">Bible study · offline first</div></div><div class="tiny muted" id="save-state">● Saved on this device</div></header><section id="home" class="tabs-section active"><div class="home-overline">YOUR QUIET SPACE <span>READ · REFLECT · GROW</span></div><div class="hero"><div><div class="eyebrow">STILLWORD · A PERSONAL PRACTICE</div><h1>Make room<br>for the <em>Word.</em></h1><p>Scripture, reflection and conversation. Return to what matters, one passage at a time.</p><div class="actions"><button class="btn hero-cta" id="continue">Continue reading <span aria-hidden="true">↗</span></button><button class="btn ghost" style="color:white" data-goto="rpg">Explore the curriculum</button></div></div><div class="hero-aside"><div class="circle"><b id="pct">0%</b><small>Bible completed</small></div></div></div><div class="section-heading"><h2>A moment in the Word</h2><span>DAILY & WEEKLY REFLECTION</span></div>
 <div class="daily-editorial">
   <article class="daily-verse" aria-labelledby="daily-verse-heading">
