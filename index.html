@@ -390,15 +390,33 @@ input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px soli
   line-height:1.1!important;white-space:normal;
  }
 }
+
+/* One editorial feature at a time: explicit two-tab switcher, not decorative tags. */
+.editorial-switch{display:grid;grid-template-columns:1fr 1fr;gap:0;margin:13px 0 0;width:100%;border-bottom:1px solid #65534d}
+.editorial-switch button{min-height:49px;padding:11px 12px;background:transparent;color:#ab9a8f;border:0;border-bottom:3px solid transparent;font:650 13px/1.3 -apple-system,BlinkMacSystemFont,sans-serif;text-align:center;cursor:pointer}
+.editorial-switch button.selected{color:#f3e7dc;border-bottom-color:#c68e91}
+.editorial-switch button:focus-visible{outline:2px solid #c68e91;outline-offset:-3px}
+.daily-editorial{display:block!important;margin-top:0!important}
+.daily-editorial article{width:100%;min-height:245px;margin-top:12px}
+.daily-editorial article[hidden]{display:none!important}
+@media(max-width:760px){
+ .editorial-switch{margin-top:9px}
+ .editorial-switch button{font-size:12px;min-height:44px;padding:9px 5px}
+ .daily-editorial article{min-height:220px;margin-top:10px}
+}
 </style></head><body><main class="shell"><header class="top"><div class="brand">Still<span>word</span><div class="eyebrow">Bible study · offline first</div></div><div class="tiny muted" id="save-state">● Saved on this device</div></header><section id="home" class="tabs-section active"><div class="home-overline">YOUR QUIET SPACE <span>READ · REFLECT · GROW</span></div><div class="hero"><div><div class="eyebrow">STILLWORD · A PERSONAL PRACTICE</div><h1>Make room<br>for the <em>Word.</em></h1><p>Scripture, reflection and conversation. Return to what matters, one passage at a time.</p><div class="actions"><button class="btn hero-cta" id="continue">Continue reading <span aria-hidden="true">↗</span></button><button class="btn ghost" style="color:white" data-goto="rpg">Explore the curriculum</button></div></div><div class="hero-aside"><div class="circle"><b id="pct">0%</b><small>Bible completed</small></div></div></div><div class="section-heading"><h2>A moment in the Word</h2><span>DAILY & WEEKLY REFLECTION</span></div>
+<div class="editorial-switch" role="tablist" aria-label="Daily and weekly inspiration">
+  <button type="button" id="editorial-tab-verse" class="selected" role="tab" aria-selected="true" aria-controls="editorial-panel-verse">Verse of the Day</button>
+  <button type="button" id="editorial-tab-thought" role="tab" aria-selected="false" aria-controls="editorial-panel-thought">Thought of the Week</button>
+</div>
 <div class="daily-editorial">
-  <article class="daily-verse" aria-labelledby="daily-verse-heading">
+  <article class="daily-verse" id="editorial-panel-verse" role="tabpanel" aria-labelledby="editorial-tab-verse daily-verse-heading">
     <div class="daily-kicker"><span id="verse-day-label">TODAY'S VERSE</span><span>KING JAMES VERSION</span></div>
     <h3 id="daily-verse-heading">Verse of the day</h3>
     <blockquote id="daily-verse-text">Thy word is a lamp unto my feet, and a light unto my path.</blockquote>
     <div class="daily-bottom"><span id="daily-verse-ref">Psalm 119:105</span><button class="daily-link" id="daily-read" type="button">Explore this passage <span aria-hidden="true">↗</span></button></div>
   </article>
-  <article class="weekly-thought" aria-labelledby="weekly-thought-heading">
+  <article class="weekly-thought" id="editorial-panel-thought" role="tabpanel" aria-labelledby="editorial-tab-thought weekly-thought-heading" hidden>
     <div class="daily-kicker"><span>WEEKLY REFLECTION</span><span id="weekly-range">THIS WEEK</span></div>
     <h3 id="weekly-thought-heading">Thought of the week</h3>
     <p id="weekly-thought-text">Faithful study begins with a willingness to listen.</p>
@@ -508,6 +526,28 @@ function renderDailyEditorial(){
 }
 $('daily-read').onclick=()=>{setSelected(currentDailyVerse.book,currentDailyVerse.chapter);tab('read')};
 $('weekly-reflect').onclick=()=>{setSelected(currentDailyVerse.book,currentDailyVerse.chapter);tab('study')};
+
+let editorialView='verse';
+function setEditorialView(view){
+ editorialView=view==='thought'?'thought':'verse';
+ for(const type of ['verse','thought']){
+  const selected=type===editorialView;
+  $('editorial-tab-'+type).classList.toggle('selected',selected);
+  $('editorial-tab-'+type).setAttribute('aria-selected',String(selected));
+  $('editorial-tab-'+type).tabIndex=selected?0:-1;
+  $('editorial-panel-'+type).hidden=!selected;
+ }
+}
+['verse','thought'].forEach(type=>{
+ $('editorial-tab-'+type).onclick=()=>setEditorialView(type);
+ $('editorial-tab-'+type).onkeydown=e=>{
+  if(e.key!=='ArrowLeft'&&e.key!=='ArrowRight')return;
+  e.preventDefault();const next=type==='verse'?'thought':'verse';
+  setEditorialView(next);$('editorial-tab-'+next).focus();
+ };
+});
+setEditorialView('verse');
+
 
 function renderHome(){const count=Object.keys(data.read).filter(k=>data.read[k]).length,p=Math.round(count/1189*100);$('pct').textContent=p+'%';$('count').textContent=`${count} / 1,189`;$('bar').style.width=p+'%';$('days').textContent=Object.keys(data.dates).length;$('entries').textContent=Object.keys(data.notes).length;$('last-ref').textContent=ref(selected.book,selected.chapter);renderDailyEditorial()}$('continue').onclick=()=>tab('read');
 function renderStudySelectors(){options($('study-book'),selected.book);chapterOptions($('study-chapter'),selected.book,selected.chapter);loadNote()}function loadNote(){const n=data.notes[key($('study-book').value,+$('study-chapter').value)]||{};for(let f of ['observe','interpret','apply','prayer'])$(f).value=n[f]||''}$('study-book').onchange=()=>{chapterOptions($('study-chapter'),$('study-book').value,1);loadNote()};$('study-chapter').onchange=loadNote;
