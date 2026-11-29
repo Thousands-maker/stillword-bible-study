@@ -27,3 +27,7 @@ The app includes a Bible chapter tracker, not the complete text of all 1,189 cha
 ## Study Together — Reflect & Reveal
 
 Select **Study together** to choose any of the 90 Life of Christ lessons. Two people can take turns using a single device, answer three guided reflection questions privately, reveal their perspectives, then discuss with follow-up prompts. The app saves only the jointly agreed takeaway and completion status to browser local storage; individual responses stay temporary. This works offline and requires no account. It is a guided discussion, not a quiz or game.
+
+## Session prayers
+
+Each of the 90 Life of Christ curriculum sessions includes an original theme-specific prayer. The same prayer appears in the individual curriculum and at the end of a Study Together conversation. Couples can discuss their own requests and save a shared takeaway. Personal notes and progress stay in local browser storage.
